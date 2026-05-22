@@ -7,9 +7,9 @@ import Intro from "./components/Intro/Intro";
 import Navbar from "./components/Navbar/Navbar";
 import Skills from "./components/Skills/Skills";
 
-import Projects from "./Pages/Projects/Projects";
-import Internships from "./Pages/Internships/Internships";
-import Certi from "./Pages/Certificates/Certi";
+import Projects from "./pages/Projects/Projects";
+import Internships from "./pages/Internships/Internships";
+import Certi from "./pages/Certificates/Certi";
 
 
 function Home() {
