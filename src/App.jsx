@@ -1,11 +1,11 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import CardGrid from "./Components/Card/CardGrid";
-import Contact from "./Components/Contacts/Contact";
-import Footer from "./Components/Footer/Footer";
-import Intro from "./Components/Intro/Intro";
-import Navbar from "./Components/Navbar/Navbar";
-import Skills from "./Components/Skills/Skills";
+import CardGrid from "./components/Card/CardGrid";
+import Contact from "./components/Contacts/Contact";
+import Footer from "./components/Footer/Footer";
+import Intro from "./components/Intro/Intro";
+import Navbar from "./components/Navbar/Navbar";
+import Skills from "./components/Skills/Skills";
 
 import Projects from "./Pages/Projects/Projects";
 import Internships from "./Pages/Internships/Internships";
